@@ -1,0 +1,2 @@
+{"name":"mirro","type":"module","scripts":{"build":"esbuild public/client.js --bundle --outfile=public/bundle.js","start":"npm run build && node server.js"},
+"dependencies":{"esbuild":"0.23.1","express":"4.21.2","ws":"8.18.0","yjs":"13.6.20"}}
